@@ -1,6 +1,6 @@
 # 📅8월 4일
 <details>
-<summary>회의록 보기</summary>
+<summary>##회의록 보기</summary>
 
 **목요일 1시에 api 서버, git 다 막힘 / db초기화도 진행함**
 
