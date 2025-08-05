@@ -307,7 +307,7 @@
 
 </details>
 
-# 2주차 주말
+# 🐛2주차 주말
 <details>
 <summary>조장의 특별 미션</summary>
 
