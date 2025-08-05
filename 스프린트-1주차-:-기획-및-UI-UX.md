@@ -135,7 +135,7 @@ https://github.com/likelion-project-README/README
 
 - https://lucide.dev/guide/packages/lucide-react  
   - Icon svg 관련 패키지 사용  
-- 🚨 용샘피드백 : 게시판 집중이 아닌 여행일정 기록 등이 메리트 필요  
+- 용샘피드백 : 게시판 집중이 아닌 여행일정 기록 등이 메리트 필요  
 
 ---
 
