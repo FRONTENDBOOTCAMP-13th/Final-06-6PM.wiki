@@ -308,7 +308,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 ## 🐛1주차 주말
 <details>
-<summary>회의록</summary>
+<summary>조장의 특별 미션</summary>
 
 <div markdown="1">
 
