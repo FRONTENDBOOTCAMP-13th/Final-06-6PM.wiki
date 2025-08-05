@@ -1,4 +1,4 @@
-# 8월 4일
+# 📅8월 4일
 <details>
 <summary>회의록</summary>
 
@@ -97,7 +97,7 @@
 
 </details>
 
-# 8월 5일
+# 📅8월 5일
 <details>
 <summary>데일리 스크럼</summary>
 
