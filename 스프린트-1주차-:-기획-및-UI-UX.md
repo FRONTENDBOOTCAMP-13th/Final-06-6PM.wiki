@@ -330,9 +330,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 - 팀원들 사용 가이드❗❗❗❗❗
     - .env 파일 생성
         - 경로 : api/dbinit
-        
-        ![image.png](attachment:a841e44c-249d-4ed4-9b2e-d4f3f169b544:image.png)
-        
+
         env 파일에 밑에 있는 코드 넣으면 됩니다.
         
         ```
