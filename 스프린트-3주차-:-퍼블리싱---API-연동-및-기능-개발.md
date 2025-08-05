@@ -1,4 +1,4 @@
-# 7월 21일
+# 📅7월 21일
 <details>
 <summary>회의록</summary>
 
@@ -100,7 +100,7 @@
 
 </details>
 
-# 7월 22일
+# 📅7월 22일
 <details>
 <summary>데일리 스크럼</summary>
 
@@ -223,7 +223,7 @@
 
 </details>
 
-# 7월 23일
+# 📅7월 23일
 <details>
 <summary>데일리 스크럼</summary>
 
@@ -323,7 +323,7 @@ https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/issues/138
 
 </details>
 
-# 7월 24일
+# 📅7월 24일
 <details>
 <summary>데일리 스크럼</summary>
 
@@ -409,7 +409,7 @@ https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/issues/138
 
 </details>
 
-# 7월 25일
+# 📅7월 25일
 <details>
 <summary>데일리 스크럼</summary>
 
