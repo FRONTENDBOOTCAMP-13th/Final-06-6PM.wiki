@@ -1,4 +1,4 @@
-# 7월 7일
+## 📅7월 7일
 <details>
 <summary>회의록</summary>
 
@@ -43,7 +43,7 @@
 
 </details>
 
-# 7월 8일
+## 📅7월 8일
 <details>
 <summary>회의록</summary>
 
@@ -125,7 +125,7 @@
 
 </details>
 
-# 7월 9일
+## 📅7월 9일
 <details>
 <summary>회의록</summary>
 
@@ -204,7 +204,7 @@ https://api.visitkorea.or.kr/#/
 
 </details>
 
-# 7월 10일
+## 📅7월 10일
 <details>
 <summary>회의록</summary>
 
@@ -250,7 +250,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 </details>
 
-# 7월 11일
+## 📅7월 11일
 <details>
 <summary>회의록</summary>
 
@@ -306,7 +306,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 </details>
 
-# 1주차 주말
+## 🐛1주차 주말
 <details>
 <summary>회의록</summary>
 
