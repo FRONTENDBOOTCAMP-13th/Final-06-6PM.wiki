@@ -1,6 +1,6 @@
 ## 📅7월 7일
 <details>
-<summary>회의록</summary>
+<summary>회의록 보기</summary>
 
 <div markdown="1">
 
@@ -40,12 +40,11 @@
 - 개발 규칙 정하기(컨벤션, 이슈명, 파일명, 브랜치 전략, 커밋 메세지 등)
 ---
 </div>
-
 </details>
 
 ## 📅7월 8일
 <details>
-<summary>회의록</summary>
+<summary>회의록 보기</summary>
 
 <div markdown="1">
 
@@ -53,54 +52,50 @@
 
 - 기획 방향 설정 - 문서인
 
-
-
-    ### **여행 리뷰 앱**
+### **여행 리뷰 앱**
     
-    나만의 인생 여행지를 올려 다른 사람들과 공유, 가장 인기 많은 여행지 후기 순위 매기는 앱
+나만의 인생 여행지를 올려 다른 사람들과 공유, 가장 인기 많은 여행지 후기 순위 매기는 앱
     
-    - 메인 페이지: 인기 여행지 랭킹, 최신 후기
-    - 여행지 등록/수정 페이지
-    - 여행지 상세 페이지 (후기, 사진, 좋아요/댓글)
-    - 내 프로필 페이지 (내가 올린 여행지들)
-    - 검색/필터 페이지 (지역별, 테마별)
+- 메인 페이지: 인기 여행지 랭킹, 최신 후기
+- 여행지 등록/수정 페이지
+- 여행지 상세 페이지 (후기, 사진, 좋아요/댓글)
+- 내 프로필 페이지 (내가 올린 여행지들)
+- 검색/필터 페이지 (지역별, 테마별)
     
-    ### **핵심 기능**
+### **핵심 기능**
     
-    **사용자**
+**사용자**
     
-    - 닉네임 기반 회원가입/로그인, 프로필 관리
+- 닉네임 기반 회원가입/로그인, 프로필 관리
     
-    **여행지 리뷰**
+**여행지 리뷰**
     
-    - 등록: 제목, 위치, 사진, 후기, 평점, 태그
-    - 수정/삭제: 내 리뷰 관리
+- 등록: 제목, 위치, 사진, 후기, 평점, 태그
+- 수정/삭제: 내 리뷰 관리
     
-    **검색/필터**
+**검색/필터**
     
-    - 키워드 검색, 지역별/테마별 필터, 정렬 기능
+- 키워드 검색, 지역별/테마별 필터, 정렬 기능
     
-    **인터랙션**
+**인터랙션**
     
-    - 좋아요, 댓글, 북마크, 공유
+- 좋아요, 댓글, 북마크, 공유
     
-    **랭킹**
+**랭킹**
     
-    - 인기 여행지 TOP 10, 최신 후기 목록
+- 인기 여행지 TOP 10, 최신 후기 목록
     
-    **UI/UX**
+**UI/UX**
     
-    - 앱, 이미지 슬라이더
+- 앱, 이미지 슬라이더
     
-    [[https://velog.io/@hvvany/페어프로젝트-Trip-Story](https://velog.io/@hvvany/%ED%8E%98%EC%96%B4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Trip-Story)](https://velog.io/@hvvany/%ED%8E%98%EC%96%B4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Trip-Story)
+[https://velog.io/@hvvany/페어프로젝트-Trip-Story](https://velog.io/@hvvany/%ED%8E%98%EC%96%B4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Trip-Story)
     
-
+- 독서 후기 앱
     
-    - 독서 후기 앱
+[https://velog.io/@forest0501/사이드-프로젝트-한페이지-북클럽-앱-복기](https://velog.io/@forest0501/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%9C%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%81%ED%81%B4%EB%9F%BD-%EC%95%B1-%EB%B3%B5%EA%B8%B0)
     
-    [[https://velog.io/@forest0501/사이드-프로젝트-한페이지-북클럽-앱-복기](https://velog.io/@forest0501/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%9C%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%81%ED%81%B4%EB%9F%BD-%EC%95%B1-%EB%B3%B5%EA%B8%B0)](https://velog.io/@forest0501/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%9C%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%81%ED%81%B4%EB%9F%BD-%EC%95%B1-%EB%B3%B5%EA%B8%B0)
-    
-    https://github.com/likelion-project-README/README
+https://github.com/likelion-project-README/README
 
 ---
     
@@ -122,12 +117,11 @@
     - 회원관리, 관리자페이지 - 박선영
 ---
 </div>
-
 </details>
 
 ## 📅7월 9일
 <details>
-<summary>회의록</summary>
+<summary>회의록 보기</summary>
 
 <div markdown="1">
 
@@ -135,19 +129,19 @@
 
 - 작업 전반 기획방향 일부 수정
     
-    https://www.figma.com/board/H24FJnDyQSvxXtLjVYoT93/6pm-mindmap?node-id=0-1&t=aN5p718DAZKppksq-1
+https://www.figma.com/board/H24FJnDyQSvxXtLjVYoT93/6pm-mindmap?node-id=0-1&t=aN5p718DAZKppksq-1
     
-    빨간색이 1순위, 노란색이 2순위, 파란색이 3순위
+빨간색이 1순위, 노란색이 2순위, 파란색이 3순위
 ---
 ### 📝 회의 내용
 
 - 피그마 디자인 진행 상황 공유
     
-    https://www.figma.com/design/C31z04dzJs1dMxgLcAn4l3/6pm?node-id=29-409&t=QP2VJaEcGWQMKRWi-1
+https://www.figma.com/design/C31z04dzJs1dMxgLcAn4l3/6pm?node-id=29-409&t=QP2VJaEcGWQMKRWi-1
     
 - 스프린트 계획 설명
     
-    https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/milestones
+https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/milestones
     
 - 작업 설정 확인 및 개인 역할 분담
     - 
@@ -201,12 +195,11 @@ https://api.visitkorea.or.kr/#/
         - 리뷰 기반 카드형 아이템 ⇒ 여행 리뷰 볼 수 있음
 ---
 </div>
-
 </details>
 
 ## 📅7월 10일
 <details>
-<summary>회의록</summary>
+<summary>회의록 보기</summary>
 
 <div markdown="1">
 
@@ -235,8 +228,6 @@ https://lottiefiles.com/free-animations/loading
 
 https://www.davidhu.io/react-spinners/
 
-### 404 Found
-
 https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 ---
@@ -247,12 +238,11 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 - API명세서 작성
 - 폴더 구조 설계
 </div>
-
 </details>
 
 ## 📅7월 11일
 <details>
-<summary>회의록</summary>
+<summary>회의록 보기</summary>
 
 <div markdown="1">
 
@@ -303,7 +293,6 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 ---
 </div>
-
 </details>
 
 ## 🐛1주차 주말
@@ -346,7 +335,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
         
         env 파일에 밑에 있는 코드 넣으면 됩니다.
         
-        ```jsx
+        ```
         // .env 파일추가
         TARGET_DIR=team
         
@@ -366,7 +355,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
         
         **파일 위치**: src/hooks/useTravelInstance.tsx
         
-        ```tsx
+        ```
         // 예시 코드
         // 1. 파일 import
         import useTravelInstance from '@/hook/useTravelInstance';
@@ -412,7 +401,7 @@ https://bootstrapbrain.com/demo/components/error-404s/error-404-1/
 
 - 활용관련
     
-    ```tsx
+    ```
     // root/.env 파일추가
     NEXT_PUBLIC_TOUR_API_KEY = ppNfTiwAbYzwikWeJmC7X2NAsMFGczyP5Tx6s82bVIw8NrgIEKAo4cRedhdtnZI5kyPzJsXulJ2CIlYOG1EiDA== 
     ```
