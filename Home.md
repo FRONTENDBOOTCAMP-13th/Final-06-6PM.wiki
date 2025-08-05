@@ -15,13 +15,11 @@
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seonyoungg) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeOinm) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyungJuCha) |
 </div>
 
-# 여행도감
+# 프로젝트 기간
 
-## 프로젝트 기간
+**2025.07.07 ~ 2025.08.07**
 
-2025.07.07 ~ 2025.08.07
-
-## 프로젝트 설명
+# 프로젝트 설명
 
 여행도감은 사용자들이 자신의 여행 경험을 체계적으로 기록하고 보관할 수 있도록 도움으로써, 마치 사용자만의 지도가 완성되는 느낌을 주는 도감 프로젝트입니다. 다양한 여행 정보와 후기를 한 곳에 모아, 사용자 간의 소통과 정보 공유를 통해 신뢰할 수 있고 누구나 쉽게 여행을 계획할 수 있도록 하였습니다.
 
@@ -53,3 +51,7 @@
 - 사용자가 작성한 글의 총 조회수와 받은 '좋아요' 수를 확인할 수 있습니다.
 - 사용자가 북마크한 글, 작성한 리뷰를 모두 확인할 수 있습니다.
 - 홈 화면에서 2개까지만 보이던 여행 일정이 마이페이지에선 전부 확인할 수 있습니다.
+
+## 상품화 계획
+- 나만의 지도로 바이럴을 돌려서 사용자를 끌어 모음
+- 대거 유입으로 여행 관련 질문이 많아지고 뉴비들이 정보를 얻음으로서 커뮤니티 활성화 및 앱 사용량 증가
