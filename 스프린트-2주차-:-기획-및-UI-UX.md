@@ -1,4 +1,4 @@
-# 7월 14일
+# 📅7월 14일
 <details>
 <summary>회의록</summary>
 
@@ -102,7 +102,7 @@
 
 </details>
 
-# 7월 15일
+# 📅7월 15일
 <details>
 <summary>회의록</summary>
 
@@ -197,7 +197,7 @@
 
 </details>
 
-# 7월 16일
+# 📅7월 16일
 <details>
 <summary>회의록</summary>
 
@@ -328,7 +328,7 @@
 
 </details>
 
-# 7월 17일
+# 📅7월 17일
 <details>
 <summary>회의록</summary>
 
