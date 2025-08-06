@@ -5,24 +5,24 @@
 
 **🔗 [여행도감 바로가기](https://final-6-6-pm.vercel.app)**
 
-<h3>팀원 소개</h3>  
+### 팀원 소개
 
-| <img src="" width=200 height=auto> | <img src="" width=200 height=auto> | <img src="" width=200 height=auto> | <img src="" width=200 height=auto> |
+| <img width="150" alt="sy" src="https://github.com/user-attachments/assets/13c6d047-130f-4e68-aca2-2ee7e704f6ef" /> | <img width="150" alt="si" src="https://github.com/user-attachments/assets/098cfb17-c743-45d3-b2ea-6b9e91948072" /> | <img width="150" alt="ah" src="https://github.com/user-attachments/assets/cf471f2d-19c3-4e56-b271-73f93c191413" /> | <img width="150" alt="hj" src="https://github.com/user-attachments/assets/6506b75f-7a90-4568-8aba-875b1dcfbb73" /> |
 |:--:|:--:|:--:|:--:|
 | **박선영** | **문서인** | **송아현** | **차형주** |
 | 팀장 / PM | PL | UX/UI | DOC |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seonyoungg) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeOinm) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyungJuCha) |
+
+**프로젝트 기간** <br/><br/>
+**2025.07.07 ~ 2025.08.07** <br/><br/>
+---
 </div>
 
-# 프로젝트 기간
-
-**2025.07.07 ~ 2025.08.07**
-#  
 
 # 프로젝트 설명
 
 여행도감은 사용자들이 자신의 여행 경험을 체계적으로 기록하고 보관할 수 있도록 도움으로써, 마치 사용자만의 지도가 완성되는 느낌을 주는 도감 프로젝트입니다. 다양한 여행 정보와 후기를 한 곳에 모아, 사용자 간의 소통과 정보 공유를 통해 신뢰할 수 있고 누구나 쉽게 여행을 계획할 수 있도록 하였습니다.
-
+<br/><br/>
 ## 주요 기능
 
 ### 1. 회원 가입 및 로그인 기능
