@@ -13,11 +13,12 @@
 | 팀장 / PM | PL | UX/UI | DOC |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seonyoungg) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeOinm) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ineahe) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyungJuCha) |
 
-**프로젝트 기간** <br/><br/>
-**2025.07.07 ~ 2025.08.07** <br/><br/>
+
 ---
 </div>
 
+**프로젝트 기간** <br/><br/>
+**2025.07.07 ~ 2025.08.07** <br/><br/>
 
 # 프로젝트 설명
 
