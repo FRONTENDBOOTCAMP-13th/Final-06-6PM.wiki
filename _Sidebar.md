@@ -16,3 +16,4 @@
 - [환경 구성](https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
 - [커밋 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [파일 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#%ED%8C%8C%EC%9D%BC-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [요구사항 명세서](https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
