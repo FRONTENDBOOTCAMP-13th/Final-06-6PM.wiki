@@ -1,4 +1,4 @@
-6PM 여행도감
+[6PM 여행도감](https://github.com/FRONTENDBOOTCAMP-13th/Final-06-6PM/wiki)
 
 # 👤팀 공간
 
