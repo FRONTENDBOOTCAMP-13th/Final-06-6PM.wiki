@@ -270,21 +270,6 @@ https://api.visitkorea.or.kr/#/
 - 환경설정(zustand 설치)  
 - 팀원들 사용 가이드❗❗❗❗❗  
   - .env 파일 생성  
-    - 경로 : api/dbinit  
-
-    env 파일에 밑에 있는 코드 넣으면 됩니다.  
-
-    ```
-    // .env 파일추가
-    TARGET_DIR=team
-
-    CLIENT_ID=febc13-final06-emjf
-
-    DB_URL=mongodb+srv://febc13-final06-emjf:febc13-final06-emjf__@openmarket.ehetjb8.mongodb.net/?retryWrites=true&w=majority&appName=febc13-final06-emjf
-
-    IMAGE_UPLOAD = update
-    ```
-
   - axios 사용  
 
     API 호출할떄 useAxiosInstance 사용해주세요❗  
