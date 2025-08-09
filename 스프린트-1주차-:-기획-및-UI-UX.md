@@ -78,12 +78,9 @@
 - UI/UX  
   - 앱, 이미지 슬라이더  
 
+- 참고 자료
 [페어프로젝트-Trip-Story](https://velog.io/@hvvany/%ED%8E%98%EC%96%B4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Trip-Story)
-
-- 독서 후기 앱  
-
 [사이드 프로젝트 한페이지 북클럽 앱 복기](https://velog.io/@forest0501/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%9C%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%81%ED%81%B4%EB%9F%BD-%EC%95%B1-%EB%B3%B5%EA%B8%B0)
-
 https://github.com/likelion-project-README/README
 
 ---
@@ -268,17 +265,13 @@ https://api.visitkorea.or.kr/#/
 - api 서버 테스트(회원값 더미데이터 입력)  
 - UseAxios 생성  
 - 환경설정(zustand 설치)  
-- 팀원들 사용 가이드❗❗❗❗❗  
+- 팀원들 사용 가이드
   - .env 파일 생성  
   - axios 사용  
-
-    API 호출할떄 useAxiosInstance 사용해주세요❗  
+    API 호출할떄 useAxiosInstance 사용해주세요
     - axios 직접 사용 ❌  
     - fetch API 사용 ❌  
-    **파일 위치**: src/hooks/useTravelInstance.tsx  
-
     ```
-    // 예시 코드
     // 1. 파일 import
     import useTravelInstance from '@/hook/useTravelInstance';
 
@@ -296,10 +289,9 @@ https://api.visitkorea.or.kr/#/
   
 🙌 도움이 필요한 부분
 
-- 여행후기에 어떤 api를 적용해야할지 고민입니다!  
+- 여행후기에 어떤 api를 적용해야할지 고민  
 상품후기api사용 → 상품api에는 `상품가격, 개수가 필수`인데 여행에는 필요x  
-게시판api사용 → 여행Q&A에만 사용하려 했는데.. 타입구분해서 Q&A, review 이렇게 나눌까요  
-아니면 용쌤에게 제작부탁?ㅎㅎㅎㅎㅅㅎㅜㅜ  
+게시판api사용 → 여행Q&A에만 사용하려 했는데.. 타입구분해서 Q&A, review 이렇게 구분 예정
 
 🐻 선영
 
@@ -308,7 +300,6 @@ https://api.visitkorea.or.kr/#/
 - 공공데이터 활용 관광지리스트 출력해보기  
 
 🔗 https://velog.io/@buttholewrinkle/Tour-API%EB%A5%BC-%EC%97%B0%EB%8F%99%ED%95%98%EC%97%AC-%EC%B6%94%EC%B2%9C-%EC%BD%94%EC%8A%A4-%ED%95%84%ED%84%B0%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0  
-
 🔗 https://api.visitkorea.or.kr/#/  
 
 - 활용관련  
