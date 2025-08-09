@@ -1,4 +1,4 @@
-## 📅7월 7일
+# 📅7월 7일
 <details>
 <summary>회의록 보기</summary>
 
@@ -40,7 +40,7 @@
 
 </details>
 
-## 📅7월 8일
+# 📅7월 8일
 <details>
 <summary>회의록 보기</summary>
 
@@ -105,7 +105,7 @@ https://github.com/likelion-project-README/README
 
 </details>
 
-## 📅7월 9일
+# 📅7월 9일
 <details>
 <summary>회의록 보기</summary>
 
@@ -164,7 +164,7 @@ https://api.visitkorea.or.kr/#/
 
 </details>
 
-## 📅7월 10일
+# 📅7월 10일
 <details>
 <summary>회의록 보기</summary>
 
@@ -204,7 +204,7 @@ https://api.visitkorea.or.kr/#/
 
 </details>
 
-## 📅7월 11일
+# 📅7월 11일
 <details>
 <summary>회의록 보기</summary>
 
